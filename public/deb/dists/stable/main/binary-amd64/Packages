@@ -1,6 +1,30 @@
 Package: ephervex
 Priority: optional
 Section: games
+Installed-Size: 156232
+Maintainer: ChaoticTrials <noreply@chaotictrials.de>
+Architecture: amd64
+Version: 1.2.0
+Depends: libc6 (>= 2.35), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 4.2)
+Filename: pool/main/e/ephervex/ephervex_1.2.0_amd64.deb
+Size: 38745604
+MD5sum: a307797cc79da7d215f70adfaa349980
+SHA1: 62d89b8a5409d84262da0eafe056a7db33cef837
+SHA256: 3ea98595f6ffcc273aee797673f0c95ccc054bb90a970c3e7268bc56f2635378
+SHA512: aee55114d317737cff76c9aeb6c4b16c02afbeba2616d26e5c97d0f3333343661d44f1cd3acc4f1e3cd0270cc5ecd13bd88e90e8a3e3237614b07dfb99bf29b6
+Description: Disposable Minecraft instances for mod development
+ Ephervex is a Linux-first Minecraft launcher and developer tool for
+ short-lived bug-reproduction environments. It imports a Modrinth, CurseForge,
+ or Prism Launcher pack, creates the instance in temporary storage, launches
+ the game, and keeps the logs and crash reports afterwards.
+ .
+ This package installs both the desktop application and the ephervex
+ command-line interface.
+Homepage: https://github.com/ChaoticTrials/Ephervex
+
+Package: ephervex
+Priority: optional
+Section: games
 Installed-Size: 153664
 Maintainer: ChaoticTrials <noreply@chaotictrials.de>
 Architecture: amd64
