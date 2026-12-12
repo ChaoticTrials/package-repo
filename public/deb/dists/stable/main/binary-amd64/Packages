@@ -981,6 +981,22 @@ Homepage: https://github.com/ChaoticTrials/sbk
 
 Package: sbk-gui
 Priority: optional
+Installed-Size: 13405
+Maintainer: MelanX
+Architecture: amd64
+Version: 0.3.0
+Depends: sbk, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/s/sbk-gui/SBK.GUI_0.3.0_amd64.deb
+Size: 5240404
+MD5sum: 5ccb3219083b40a076ed885a0be835b1
+SHA1: 91120d2f8ad61df0298bf38860d484631d2abac6
+SHA256: 8c903a68699d3716e2c53da9f63025aeaa9a2f534cb637f1539a06364ba5d5cd
+SHA512: de4d3aba49a6a1f3fb3335a9ee89be46775be93c77f7f5c3cb12cbb1919312df3642584bc1e76b57d9f1cd8a5375431a8cdb964fef9f884dd42d9f09d4fd0264
+Description: SBK archive browser
+ (none)
+
+Package: sbk-gui
+Priority: optional
 Installed-Size: 13302
 Maintainer: MelanX
 Architecture: amd64
